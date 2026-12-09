@@ -125,11 +125,17 @@ h2 {
   letter-spacing: -0.02em;
 }
 
-.author {
+.meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
   margin: 4px 0 0;
-  color: var(--green);
   font-size: 14px;
 }
+
+.author { color: var(--green); }
+
+.hits { color: var(--muted); }
 
 .desc {
   min-height: 3em;
