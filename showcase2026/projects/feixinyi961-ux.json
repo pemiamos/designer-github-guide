@@ -2,11 +2,13 @@
   "login": "feixinyi961-ux",
   "author": "Fei xinyi",
   "name": "草木纪·Flora Atlas",
-  "description": "让你叫得出身边草木的名字",
+  "description": "跟着外星观察员认识 16 种植物，从叶片、花和果实找线索，点亮图鉴，再用新照片挑战自己。",
   "github": "https://github.com/feixinyi961-ux/Flora-Atlas",
   "demo": "https://feixinyi961-ux.github.io/Flora-Atlas/",
   "images": [
     "images/feixinyi961-ux-01.jpg",
-    "images/feixinyi961-ux-02.jpg"
+    "images/feixinyi961-ux-02.jpg",
+    "images/feixinyi961-ux-03.jpg"
   ]
 }
+
