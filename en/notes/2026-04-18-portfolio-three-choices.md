@@ -1,4 +1,4 @@
-> [中文](../../notes/2026-04-18-GitHub%20%E4%B8%8A%E8%AE%BE%E8%AE%A1%E5%B8%88%20Portfolio%20%E4%B8%89%E7%BB%B4%E5%BA%A6%E9%80%89%E6%8B%A9%E4%B8%8E%E6%94%BB%E7%95%A5.html) · English
+> [中文](https://pemiamos.github.io/designer-github-guide/notes/2026-04-18-GitHub%20%E4%B8%8A%E8%AE%BE%E8%AE%A1%E5%B8%88%20Portfolio%20%E4%B8%89%E7%BB%B4%E5%BA%A6%E9%80%89%E6%8B%A9%E4%B8%8E%E6%94%BB%E7%95%A5.html) · English
 
 # 2026-04-18 · Three choices for a designer's portfolio on GitHub
 

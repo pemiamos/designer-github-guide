@@ -1,4 +1,4 @@
-> [中文](../../notes/2026-04-19%E7%94%A8%20GitHub%20Pages%20%2B%20Astro%20%E6%90%AD%E5%BB%BA%E8%AE%BE%E8%AE%A1%E5%B8%88%E4%BD%9C%E5%93%81%E9%9B%86%E7%BD%91.html) · English
+> [中文](https://pemiamos.github.io/designer-github-guide/notes/2026-04-19%E7%94%A8%20GitHub%20Pages%20%2B%20Astro%20%E6%90%AD%E5%BB%BA%E8%AE%BE%E8%AE%A1%E5%B8%88%E4%BD%9C%E5%93%81%E9%9B%86%E7%BD%91.html) · English
 
 # 2026-04-19 · A designer portfolio with GitHub Pages and Astro
 
