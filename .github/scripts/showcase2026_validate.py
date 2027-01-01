@@ -223,7 +223,13 @@ def validate_existing_projects(root=Path("showcase2026")):
     return errors
 
 
+SHOWCASE_CLOSED = True
+CLOSED_MESSAGE = "2026 班级展示墙已结束收稿，只保留展示。不再接受新的项目提交或更新。"
+
+
 def validate_student_pull_request(paths):
+    if SHOWCASE_CLOSED:
+        return [CLOSED_MESSAGE]
     errors = []
     ids = set()
     for path in paths:

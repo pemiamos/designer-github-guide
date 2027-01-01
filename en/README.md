@@ -23,7 +23,7 @@ This guide starts from what designers actually need. It answers one question: **
 - [Figma: Introduction to Design Systems](docs/06-figma-introduction-to-design-systems.md) — the official course map: principles, foundations, a Figma library, documentation, and tokens
 - [Notes](notes/) — a running record of practice
 - [HCI Encyclopedia](hci/README.md) — Chinese translations of 49 chapters; the English text stays with the original book
-- [2026 class project wall](https://pemiamos.github.io/designer-github-guide/showcase2026/) — this year's work. The page has a language switch. Submission: [student guide](showcase2026/student-guide.md). Setup and review: [teacher guide](showcase2026/teacher-guide.md)
+- [2026 class project wall](https://pemiamos.github.io/designer-github-guide/showcase2026/) — this year's work. The wall is closed to new submissions and stays up for viewing. The next class uses the [showcase template](https://github.com/pemiamos/class-showcase-template). The 2026 notes are the [student guide](showcase2026/student-guide.md) and the [teacher guide](showcase2026/teacher-guide.md).
 
 ## The HCI Encyclopedia
 
