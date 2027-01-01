@@ -2,7 +2,9 @@
 
 # How to add your project to the 2026 class showcase wall
 
-The wall's address (your project appears only after the pull request is merged):
+> The 2026 class wall is closed to new submissions and stays up for viewing. Projects already on the wall are no longer updated. The next class uses the [showcase template](https://github.com/pemiamos/class-showcase-template). The steps below are kept as a record.
+
+The wall's address:
 
 https://pemiamos.github.io/designer-github-guide/showcase2026/
 
@@ -243,6 +245,7 @@ When you are done, send the PR link to the student, and say this: until it is me
 
 ### Cases where you must stop
 
+- The 2026 class wall is closed. Do not submit or update a project
 - Any image about to be committed is larger than 1048576 bytes
 - The workspace is not the student's own fork
 - The student asks to commit someone else's files, the whole source of the work, or to upload the images to Aliyun

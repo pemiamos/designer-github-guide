@@ -2,7 +2,7 @@
 
 # Building the project showcase wall (teacher's edition)
 
-> Add the 2026 class showcase wall to `designer-github-guide`. After a student forks the repository, they hand the [student guide](./student-guide.md) to an AI agent. The AI writes that student's own project files and opens a pull request. You review it, merge it, and GitHub Pages updates.
+> The 2026 class wall is closed to new submissions and stays up for viewing. For the next class, create a new repository from the [showcase template](https://github.com/pemiamos/class-showcase-template). Do not ask students to fork this guide. The notes below record how the 2026 class was run.
 
 Wall address:
 
@@ -133,7 +133,7 @@ To accept the work, open the Pages address above. Double-clicking the local `ind
 
 Runs when a pull request changes showcase files: `showcase2026/**`, `en/showcase2026/**`, the check scripts, and these two Actions.
 
-When a student submits from their own fork, fail if any one of these is not met:
+The 2026 wall is closed. A pull request from a student's fork fails, and the reason is that the wall no longer accepts submissions. The rules below are kept as a record:
 
 - Changed files may only be `showcase2026/projects/<project-id>.json` and `showcase2026/images/<project-id>-0[1-3].(jpg|jpeg|png|webp)`, where `<project-id>` is `<login>` or `<login>__<slug>`
 - A single PR may contain only one `<login>`, and may include several projects by that student

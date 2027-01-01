@@ -23,7 +23,7 @@
 - [Figma 设计系统入门课程](docs/06-Figma设计系统入门课程.md) — 官方课大纲：原则、基础、在 Figma 里建库、文档和令牌
 - [学习笔记](notes/) — 持续更新的实战记录
 - [HCI 百科（中文翻译）](HCI百科/) — 人机交互百科全书第二版，49 章节中文译文
-- [2026 班级项目展示墙](https://pemiamos.github.io/designer-github-guide/showcase2026/) — 本班作品。提交方式见 [学生指南](showcase2026/学生指南_如何提交项目到展示墙.md)，搭建与审核见 [教师指南](showcase2026/教师指南_项目展示墙搭建教程.md)
+- [2026 班级项目展示墙](https://pemiamos.github.io/designer-github-guide/showcase2026/) — 本班作品。展示墙已结束收稿，只保留展示。下一班使用 [展示墙模板](https://github.com/pemiamos/class-showcase-template)。2026 年的提交说明见 [学生指南](showcase2026/学生指南_如何提交项目到展示墙.md)，搭建记录见 [教师指南](showcase2026/教师指南_项目展示墙搭建教程.md)
 
 ## HCI 百科全书
 
@@ -57,4 +57,4 @@
 
 ---
 
-*最后更新:2026-12-15 · 持续维护中*
+*最后更新:2027-01-02 · 持续维护中*
