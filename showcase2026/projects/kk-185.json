@@ -1,8 +1,8 @@
 {
   "login": "kk-185",
   "author": "Zhou xihao",
-  "name": "DayForge · 日光旅人",
-  "description": "记录每次训练的动作和组数，完成训练获得积分，化为旅人挑战副本的回合。",
+  "name": "炼途 DayForge",
+  "description": "把训练记成手记：记录动作、组次和重量，回看真实训练积累，再让旅人随训练成长。",
   "github": "https://github.com/kk-185/DayForge",
   "demo": "https://dayforge-fitness.pages.dev/",
   "images": [
