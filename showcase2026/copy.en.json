@@ -19,13 +19,25 @@
     "name": "Fold Square",
     "description": "A WeChat mini-game that teaches you to fold a T-shirt, first by following the gestures, then on your own."
   },
+  "RainWang1124": {
+    "name": "QueenHami",
+    "description": "Helps first-time keepers of golden hamsters with daily care, health checks, and what to do in an emergency."
+  },
   "YDSZ001": {
     "name": "Where To Today",
-    "description": "A small web prototype that recommends an activity for the time you have. Pick a duration, draw a place, and draw again if it does not fit."
+    "description": "Follow Manman the duck and draw a card for the time you have, from a stroll nearby to a short trip, then keep the photos and feelings along the way as a trail."
   },
   "blairlily2006-glitch": {
     "name": "palette",
     "description": "For the mixing problem: enter a target color and get a recipe in base colors."
+  },
+  "blairlily2006-glitch__bubble-play": {
+    "name": "Bubble Play",
+    "description": "Turn favorite photos into your own little cards, build a deck, and find every matching card before the countdown ends."
+  },
+  "blairlily2006-glitch__nienie-studio": {
+    "name": "nienie studio",
+    "description": "A 3D stress-toy studio with gesture control: choose colors, decorate, dip it in wax, then crush a crackly squeeze toy that is yours alone."
   },
   "canchuang": {
     "name": "LUCID · Sort the thought out",
@@ -41,7 +53,7 @@
   },
   "feixinyi961-ux": {
     "name": "Flora Atlas",
-    "description": "So you can name the plants around you."
+    "description": "Meet 16 plants with an alien observer. Look for clues in leaves, flowers, and fruit, light up the field guide, then test yourself on new photos."
   },
   "jul11a3": {
     "name": "Color Vinyl Workshop",
@@ -52,8 +64,8 @@
     "description": "Keep expiry dates for IDs, car insurance, subscriptions, and the like, and see what to handle first on a countdown and a calendar."
   },
   "kk-185": {
-    "name": "DayForge · Daylight Traveler",
-    "description": "Log each workout's moves and sets. Finishing a session earns points that become turns for a traveler in a dungeon."
+    "name": "DayForge",
+    "description": "A training log kept like a journal: record moves, sets, and weight, look back at what has really built up, and let a traveler grow with your training."
   },
   "lxy060807": {
     "name": "West Lake Light",
@@ -68,8 +80,12 @@
     "description": "A companion-booking platform themed on Delta Force: pick a club, book a companion, place an order, manage it, and use a virtual wallet."
   },
   "niana3584": {
-    "name": "Pushuan",
-    "description": "For chain brands and possible franchisees: live investment math, operating scenarios, and an interactive report for the cost and risk of opening a store."
+    "name": "Zhimou · Course Demo",
+    "description": "A demo on fictional data: choose security equipment, build a parts list, price the quote, and export the proposal, from sorting out the need to delivering the quote."
+  },
+  "niana3584__nightcast": {
+    "name": "NightCast",
+    "description": "Two people, 60 yuan for Halloween costumes, and one of them has ten minutes left. Pull the tag for Room 13, swap props, count the cost, then agree on who does what and take the photo."
   },
   "peaccce": {
     "name": "postcard-webapp",
