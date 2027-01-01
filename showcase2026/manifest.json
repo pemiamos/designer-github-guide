@@ -353,6 +353,34 @@
     ]
   },
   {
+    "id": "woaichixiangcaiOvO__delta",
+    "login": "woaichixiangcaiOvO",
+    "author": "Wang haoxuan",
+    "name": "DELTA · 赛车策略游戏",
+    "description": "路面还是干的，现在就换雨胎吗？在这支游戏宣传片中，跟着 44 号和 63 号赛车，看一次进站决定如何改变雨战。",
+    "github": "https://github.com/woaichixiangcaiOvO/delta-trailer",
+    "demo": "https://woaichixiangcaiovo.github.io/works/delta/#film",
+    "images": [
+      "images/woaichixiangcaiOvO__delta-01.webp",
+      "images/woaichixiangcaiOvO__delta-02.webp",
+      "images/woaichixiangcaiOvO__delta-03.webp"
+    ]
+  },
+  {
+    "id": "woaichixiangcaiOvO__haru-korean",
+    "login": "woaichixiangcaiOvO",
+    "author": "Wang haoxuan",
+    "name": "一日韩语 · Haru Korean",
+    "description": "我和 @SNOWL667 共同设计开发的韩语学习手帐，从拼读第一个单词开始，跟读日常对话，录下自己的声音对照练习。",
+    "github": "https://github.com/woaichixiangcaiOvO/haru-korean-showcase",
+    "demo": "https://haru-korean-fox47.majormyrtle14.chatgpt.site/",
+    "images": [
+      "images/woaichixiangcaiOvO__haru-korean-01.webp",
+      "images/woaichixiangcaiOvO__haru-korean-02.webp",
+      "images/woaichixiangcaiOvO__haru-korean-03.webp"
+    ]
+  },
+  {
     "login": "YDSZ001",
     "author": "Zhou ying",
     "name": "今天去哪里",
