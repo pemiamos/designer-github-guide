@@ -1,0 +1,13 @@
+{
+  "login": "blairlily2006-glitch",
+  "author": "Tong ziwei",
+  "name": "泡泡玩",
+  "description": "把喜欢的照片做成专属小卡，组一套自己的卡组，在倒计时结束前找出所有相同的卡片。",
+  "github": "https://github.com/blairlily2006-glitch/Match-3-Game",
+  "demo": "https://blairlily2006-glitch.github.io/Match-3-Game/",
+  "images": [
+    "images/blairlily2006-glitch__bubble-play-01.jpg",
+    "images/blairlily2006-glitch__bubble-play-02.jpg",
+    "images/blairlily2006-glitch__bubble-play-03.jpg"
+  ]
+}
