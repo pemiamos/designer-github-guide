@@ -103,9 +103,9 @@ AI 执行完任务后，不会直接偷偷改掉你的文件，而是以「差�
 更细的平台记录：
 
 - [GitHub Pages 和 GitHub 网页的差异](../notes/2026-04-18-GitHub-Pages和GitHub网页的差异.md)
-- [用 GitHub Pages + Astro 搭建设计师作品集网](../notes/2026-04-19用%20GitHub%20Pages%20+%20Astro%20搭建设计师作品集网.md)
-- [Vercel 自动化部署与独立域名绑定](../notes/2026-04-21-Vercel%20自动化部署与独立域名绑定%20SOP%20%28标准操作流程%29.md)
-- [用 Netlify + Decap CMS 为作品集添加可视化内容管理](../notes/2026-04-20-用%20Netlify%20+%20Decap%20CMS%20为设计师作品集添加可视化内容管理.md)
+- [用 GitHub Pages + Astro 搭建设计师作品集网](https://pemiamos.github.io/designer-github-guide/notes/2026-04-19%E7%94%A8%20GitHub%20Pages%20%2B%20Astro%20%E6%90%AD%E5%BB%BA%E8%AE%BE%E8%AE%A1%E5%B8%88%E4%BD%9C%E5%93%81%E9%9B%86%E7%BD%91.html)
+- [Vercel 自动化部署与独立域名绑定](https://pemiamos.github.io/designer-github-guide/notes/2026-04-21-Vercel%20%E8%87%AA%E5%8A%A8%E5%8C%96%E9%83%A8%E7%BD%B2%E4%B8%8E%E7%8B%AC%E7%AB%8B%E5%9F%9F%E5%90%8D%E7%BB%91%E5%AE%9A%20SOP%20%28%E6%A0%87%E5%87%86%E6%93%8D%E4%BD%9C%E6%B5%81%E7%A8%8B%29.html)
+- [用 Netlify + Decap CMS 为作品集添加可视化内容管理](https://pemiamos.github.io/designer-github-guide/notes/2026-04-20-%E7%94%A8%20Netlify%20%2B%20Decap%20CMS%20%E4%B8%BA%E8%AE%BE%E8%AE%A1%E5%B8%88%E4%BD%9C%E5%93%81%E9%9B%86%E6%B7%BB%E5%8A%A0%E5%8F%AF%E8%A7%86%E5%8C%96%E5%86%85%E5%AE%B9%E7%AE%A1%E7%90%86.html)
 - [知啾：网页图片上线前先处理的三件事](../notes/2026-12-07-知啾：网页图片上线前先处理的三件事.md) — 学生案例，图片体积、中文文件名 404、换部署前先核对路径
 - [用阿里云 OSS 加速 GitHub Pages 上的图片](../notes/2026-12-07-用阿里云OSS加速GitHub-Pages上的图片.md) — 页面仍放在 GitHub Pages，图片复制到杭州的公共读桶
 
